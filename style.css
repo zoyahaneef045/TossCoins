@@ -1,0 +1,57 @@
+body {
+    background: linear-gradient(135deg, #ff8a00, #ff5e62);
+    font-family: "Poppins", sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Box */
+.container{
+    background: #ffffffcc;
+    padding: 30px 40px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    backdrop-filter: blur(8px);
+    transition: transform 0.25s;
+}
+
+.container:hover {
+    transform: translateY(-4px);
+}
+
+/* Heading */
+ h1 {
+    margin: 0 0 10px;
+    font-size: 26px;
+    font-weight: 600;
+    color: #3a3838;
+}
+
+/* Result Text */
+#result {
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: 500;
+    color: #444;
+}
+
+/* Button */
+.toss-btn {
+    background: #2b7bff;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 25px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 91, 255, 0.3);
+    transition: 0.25s;
+}
+
+.toss-btn:hover {
+    background: #1a62d6;
+    box-shadow: 0 6px 18px rgba(0, 91, 255, 0.45);
+}
